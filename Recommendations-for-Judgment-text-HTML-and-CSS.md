@@ -14,9 +14,9 @@ The example page provided has used various techniques to ensure judgment HTML is
 
 > “The intent of this Success Criterion is to enable a user agent to provide an alternative presentation of content while preserving the reading order needed to understand the meaning”
 
-## Expose semantic roles where appropriate
+## Expose semantic roles, where appropriate
 
-The Judgment text page included in this document makes use of various semantic elements, including `<time>` for dates, `<address>` for addresses and `<q>` for quotes.
+The Judgment text page included in this document makes use of various semantic elements, including `<time>` for dates, `<address>` for addresses and `<q>` for quotes. There are some cases - such as lists within the Judgment text, where a semantic element didn't seem appropriate - so some thought may be required about when/how to apply semantics. 
 
 ## Make effective and appropriate use of HTML headings
 
@@ -26,6 +26,7 @@ Headings communicate the organization of the content on the page. Web browsers, 
 * Makes use of headings to provide information and express relationships (WCAG Success Criterion 1.3.1 Info and Relationships)
 * Ensures the text of headings is meaningful to users navigating the page both in and out of context (WCAG Success Criterion 2.4.6 Headings and Labels) 
 
+> “When headings are clear and descriptive, users can find the information they seek more easily, and they can understand the relationships between different parts of the content more easily” (Understanding Success Criterion 2.4.6)
 
 ## Deliver images of an appropriate size
 
@@ -34,6 +35,10 @@ While this is not an image heavy page we should still ensure that served images 
 ## Consider introducing SVG images 
 
 The existing images are relatively low quality and appear to have been scanned. Sourcing SVG variants will ensure better resolution across screen resolutions.
+
+## Use ARIA to hide decorative content from assistive technologies
+
+There are a number of places where text is included in the HTML of Judgments that seems to serve only for decoration. To ensure this is not interpreted as content by assistive technologies, the Judgment text page within this repository uses ARIA to hide this from assistive technologies. 
 
 ## Provide text alternatives for all images
 
@@ -50,3 +55,9 @@ The judgment text page included in this repository incorporates performance best
 ## Ensure a CSP that is effective against XSS attacks
 
 The judgment text page included in this repository has strong Content Security Policy. Since this page is unlikely to require any JavaScript, consider implementing a CSP that does not allow any JavaScript from any source to run on the page. 
+
+## Justified text 
+
+The printed Judgment text has justified content. This may not translate well to the Web as 
+
+> Many people with cognitive disabilities have a great deal of trouble with blocks of text that are justified (aligned to both the left and the right margins). The spaces between words create "rivers of white" running down the page, which can make the text difficult for some people to read. This failure describes situations where this confusing text layout occurs. The best way to avoid this problem is not to create text layout that is fully justified. (Understanding Success Criterion 1.4.8)
