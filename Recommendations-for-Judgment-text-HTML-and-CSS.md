@@ -65,3 +65,5 @@ The judgment text page included in this repository has strong Content Security P
 The printed Judgment text has justified content. This may not translate well to the Web as 
 
 > Many people with cognitive disabilities have a great deal of trouble with blocks of text that are justified (aligned to both the left and the right margins). The spaces between words create "rivers of white" running down the page, which can make the text difficult for some people to read. This failure describes situations where this confusing text layout occurs. The best way to avoid this problem is not to create text layout that is fully justified. (Understanding Success Criterion 1.4.8)
+
+The Judgment text page within this repository has not therefore justified the content.
