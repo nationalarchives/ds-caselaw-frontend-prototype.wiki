@@ -28,6 +28,8 @@ Headings communicate the organization of the content on the page. Web browsers, 
 
 > “When headings are clear and descriptive, users can find the information they seek more easily, and they can understand the relationships between different parts of the content more easily” (Understanding Success Criterion 2.4.6)
 
+![Heading outline of example page](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/heading_outline.png?token=AD2CJS7JWTY6RMZYJ7PKYC3BYSFWG)
+
 ## Use anchor links to provide quick access to each paragraph over HTTP
 
 The number for each paragraph in the Judgment text page included in this repository has a link that allows it to be accessed directly via a Web link.
