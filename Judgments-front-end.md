@@ -1,1 +1,0 @@
-This wiki contains notes and recommendations for the Judgments front end
