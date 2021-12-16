@@ -7,11 +7,43 @@ This will improve resilience, ensure greater consistency across user agents and 
 
 > “In content implemented using markup languages, elements have complete start and end tags, elements are nested according to their specifications, elements do not contain duplicate attributes, and any IDs are unique, except where the specifications allow these features. (Level A)”
 
-Test this by running Judgment text pages through the HTML validator
+Test this by running Judgment text pages through the HTML validator. The HTML example in this repository has no errors or warnings.
 
 ## Structure HTML to support reading order without reliance upon CSS 
 
-The example page provided has used various techniques to ensure judgment HTML is structured to support reading order without reliance upon CSS (which is what will be experienced by many users of assistive technology). We then use CSS to recreate the desired layout. This is important in relation to Success Criterion 1.3.2:
+The example page provided has used various techniques to ensure judgment HTML is structured to support reading order without reliance upon CSS (which is what will be experienced by many users of assistive technology). We then use CSS to recreate the desired layout. This is visible by looking at the source code for the Judgment header. This is necessary to comply with Success Criterion 1.3.2:
 
 > “The intent of this Success Criterion is to enable a user agent to provide an alternative presentation of content while preserving the reading order needed to understand the meaning”
 
+## Make effective and appropriate use of HTML headings
+
+Headings communicate the organization of the content on the page. Web browsers, plug-ins, and assistive technologies can use them to provide in-page navigation. The heading approach included in the HTML Judgment page within this repository: 
+
+* Uses headings to convey and reinforce the structure of the document, including by ensuring headings are sequentially descending
+* Makes use of headings to provide information and express relationships (WCAG Success Criterion 1.3.1 Info and Relationships)
+* Ensures the text of headings is meaningful to users navigating the page both in and out of context (WCAG Success Criterion 2.4.6 Headings and Labels) 
+
+
+## Deliver images of an appropriate size
+
+While this is not an image heavy page we should still ensure that served images match the display size on the user's screen. 
+
+## Consider introducing SVG images 
+
+The existing images are relatively low quality and appear to have been scanned. Sourcing SVG variants will ensure better resolution across screen resolutions.
+
+## Provide text alternatives for all images
+
+Success Criterion 1.1.1 states that all non-text content that is presented to the user has a text alternative that serves the equivalent purpose. This will allow the information to be changed into other forms people need, such as large print, braille, speech, symbols or simpler language.
+
+## Externalise CSS and use a methodology such as BEM
+
+This will ensure a clear separation of concerns, improve performance and assist with maintainability (Note: there might be a case for inlining some critical CSS and deferring non-critical CSS resources to improve render times, but this is an optimisation that may not prove justified in the context of a page of this type) 
+
+## Follow performance best practices
+
+The judgment text page included in this repository incorporates performance best practices as identified by Lighthouse scoring 100%
+
+## Ensure a CSP that is effective against XSS attacks
+
+The judgment text page included in this repository has strong Content Security Policy. Since this page is unlikely to require any JavaScript, consider implementing a CSP that does not allow any JavaScript from any source to run on the page. 
