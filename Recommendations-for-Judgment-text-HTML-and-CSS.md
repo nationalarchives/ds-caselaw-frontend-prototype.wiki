@@ -28,6 +28,10 @@ Headings communicate the organization of the content on the page. Web browsers, 
 
 > “When headings are clear and descriptive, users can find the information they seek more easily, and they can understand the relationships between different parts of the content more easily” (Understanding Success Criterion 2.4.6)
 
+## Use anchor links to provide quick access to each paragraph over HTTP
+
+The number for each paragraph in the Judgment text page included in this repository has a link that allows it to be accessed directly via a Web link.
+
 ## Deliver images of an appropriate size
 
 While this is not an image heavy page we should still ensure that served images match the display size on the user's screen. 
