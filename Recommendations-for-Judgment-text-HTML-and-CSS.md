@@ -16,6 +16,8 @@ The example page provided has used various techniques to ensure judgment HTML is
 
 > “The intent of this Success Criterion is to enable a user agent to provide an alternative presentation of content while preserving the reading order needed to understand the meaning”
 
+![How CSS changes a meaningful reading order to match the desired formatting](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/no_css_to_css.png?token=AD2CJS7V53AMAXGUTRDPYBDBYSGV4)
+
 ## Expose semantic roles, where appropriate
 
 The Judgment text page included in this document makes use of various semantic elements, including `<time>` for dates, `<address>` for addresses and `<q>` or `<blockquote>` for quotes. There are some cases - such as lists within the Judgment text, where a semantic element didn't seem appropriate - so some thought may be required about when/how to apply semantics. 
