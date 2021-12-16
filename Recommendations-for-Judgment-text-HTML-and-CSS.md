@@ -16,7 +16,7 @@ The example page provided has used various techniques to ensure judgment HTML is
 
 ## Expose semantic roles, where appropriate
 
-The Judgment text page included in this document makes use of various semantic elements, including `<time>` for dates, `<address>` for addresses and `<q>` for quotes. There are some cases - such as lists within the Judgment text, where a semantic element didn't seem appropriate - so some thought may be required about when/how to apply semantics. 
+The Judgment text page included in this document makes use of various semantic elements, including `<time>` for dates, `<address>` for addresses and `<q>` or `<blockquote>` for quotes. There are some cases - such as lists within the Judgment text, where a semantic element didn't seem appropriate - so some thought may be required about when/how to apply semantics. 
 
 ## Make effective and appropriate use of HTML headings
 
