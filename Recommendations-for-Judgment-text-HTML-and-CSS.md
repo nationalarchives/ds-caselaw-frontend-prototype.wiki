@@ -12,7 +12,7 @@ This will improve resilience, ensure greater consistency across user agents and 
 
 ## Structure HTML to support reading order without reliance upon CSS 
 
-The judgment text page included in the Flask application is structured to support reading order without reliance upon CSS. This rendering will be experienced by many users of assistive technology. We have then used CSS to recreate the desired layout. This is visible by looking at the source code for the Judgment header. This is necessary to comply with Success Criterion 1.3.2:
+The judgment text page included in the Flask application is structured to support reading order without reliance upon CSS. This rendering will be experienced by many users of assistive technology (and anyone for whom CSS fails to load). We have then used CSS to recreate the desired layout. This is visible by looking at the source code for the Judgment header. This is necessary to comply with Success Criterion 1.3.2:
 
 > “_The intent of this Success Criterion is to enable a user agent to provide an alternative presentation of content while preserving the reading order needed to understand the meaning_”
 
