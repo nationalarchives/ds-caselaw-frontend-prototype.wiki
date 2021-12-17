@@ -2,11 +2,11 @@ This page describes the approach and rationale for the HTML and CSS approach use
 
 ## Ensure standards compliant, valid HTML
 
-This will improve resilience, ensure greater consistency across user agents and help meeting the accssibility duty. WCAG Success Criterion 4.1.1 (Level A) states 
+This will improve resilience, ensure greater consistency across user agents and help meeting the accessibility duty. WCAG Success Criterion 4.1.1 (Level A) states 
 
-> “In content implemented using markup languages, elements have complete start and end tags, elements are nested according to their specifications, elements do not contain duplicate attributes, and any IDs are unique, except where the specifications allow these features. (Level A)”
+> “_In content implemented using markup languages, elements have complete start and end tags, elements are nested according to their specifications, elements do not contain duplicate attributes, and any IDs are unique, except where the specifications allow these features. (Level A)_”
 
-Test this by running Judgment text pages through the HTML validator. The HTML example in this repository has no errors or warnings.
+**How to test:** run Judgment text pages through a HTML validator (Note: The HTML example in this repository has no errors or warnings)
 
 ![Screen shot of judgment page validating](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/validation.png?token=AD2CJS4EI6PMHV3KF42TOWDBYSF3Y)
 
