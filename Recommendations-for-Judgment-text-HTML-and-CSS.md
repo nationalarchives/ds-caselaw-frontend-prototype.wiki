@@ -38,9 +38,11 @@ Headings communicate the organization of the content on the page. Web browsers, 
 
 ![Heading outline of example page](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/heading_outline.png?token=AD2CJS7JWTY6RMZYJ7PKYC3BYSFWG)
 
+**How to test:** run the page through an automated accessibility testing tool to identify any problems with sequentially descending headings **and** manually review the page to ensure headings have been used effectively
+
 ## Use anchor links to provide quick access to each paragraph over HTTP
 
-The number for each paragraph in the Judgment text page included in this repository has a link that allows it to be accessed directly via a Web link.
+The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link.
 
 ## Deliver images of an appropriate size
 
