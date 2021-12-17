@@ -56,7 +56,7 @@ While this is not an image heavy page we should still ensure that served images 
 
 The existing images are relatively low quality and appear to have been scanned. Sourcing SVG variants will ensure better resolution across screen resolutions.
 
-![Sample image included in site](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/image.png?token=AD2CJS5KKKLJBT6Y272OA6LBYSF6I)
+![Sample image included in site](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/image.png?token=AD2CJS7IUOY2A52NTRXYRNDBYXDSM)
 
 ## Use ARIA to hide decorative content from assistive technologies
 
