@@ -18,6 +18,8 @@ The judgment text page included in the Flask application is structured to suppor
 
 ![How CSS changes a meaningful reading order to match the desired formatting](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/no_css_to_css.png?token=AD2CJS7V53AMAXGUTRDPYBDBYSGV4)
 
+**How to test:** run the page without CSS and test that the reading order is correct (Note: this is especially important for the judgment heading where the printed order has descriptions appear to the right of what they describe)
+
 ## Expose semantic roles, where appropriate
 
 The Judgment text page included in this document makes use of various semantic elements, including `<time>` for dates, `<address>` for addresses and `<q>` or `<blockquote>` for quotes. There are some cases - such as lists within the Judgment text, where a semantic element didn't seem appropriate - so some thought may be required about when/how to apply semantics. 
