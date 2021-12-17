@@ -22,7 +22,7 @@ The judgment text page included in the Flask application is structured to suppor
 
 ## Adjust default font size at different screen widths
 
-To aid readability CSS is used to slightly increase font size and line height on smaller screens. On larger screen sizes the default `1rem` size is used.
+To aid readability CSS is used to slightly increase font size as the viewport decreases in width. On larger screen sizes the default `1rem` size is used.
 
 ## Expose semantic roles, where appropriate
 
