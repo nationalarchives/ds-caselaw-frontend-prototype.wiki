@@ -56,6 +56,8 @@ Headings communicate the organization of the content on the page. Web browsers, 
 
 The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link.
 
+We may need to give further thought to the best UI patterns for this because the links serve more to provide users with the destination (rather than linking to a location within the page).
+
 ## Image size, format and text alternatives
 
 While this is not an image heavy page we should:
