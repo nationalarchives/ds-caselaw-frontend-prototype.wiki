@@ -26,6 +26,12 @@ Ensuring a meaningful sequence is also necessary to comply with Success Criterio
 
 To aid readability CSS is used to slightly increase font size as the viewport decreases in width. On larger screen sizes the default `1rem` size is used.
 
+## Consider using a different layout on smaller screens
+
+The column layout of printed documents is not best suited to smaller digital displays and it may be beneficial to restrict this presentation to larger screen sizes. The example within the Flask application uses CSS media queries to oapply a different presentation on smaller screens. 
+
+![How layout changes with screen size](https://github.com/nationalarchives/ds-judgments-frontend/raw/main/repo_images/media_queries.gif)
+
 ## Expose semantic roles, where appropriate
 
 The Judgment text page included in this document makes use of various semantic elements, including `<time>` for dates, `<address>` for addresses, `<abbr>` for abbreviations and `<q>` or `<blockquote>` for quotes. There are some cases - such as lists within the Judgment text, where a semantic element didn't seem appropriate - so some thought may be required about when/how to apply semantics. 
