@@ -28,7 +28,7 @@ To aid readability CSS is used to slightly increase font size as the viewport de
 
 ## Consider using a different layout on smaller screens
 
-The column layout of printed documents is not best suited to smaller digital displays and it may be beneficial to restrict this presentation to larger screen sizes. The example within the Flask application uses CSS media queries to oapply a different presentation on smaller screens. 
+The multi column layout of the printed judgment is not best suited to smaller digital displays. It may be beneficial to restrict this presentation to larger screen sizes. The example within the Flask application uses CSS media queries to apply a different presentation on smaller screens. 
 
 ![How layout changes with screen size](https://github.com/nationalarchives/ds-judgments-frontend/raw/main/repo_images/media_queries.gif)
 
