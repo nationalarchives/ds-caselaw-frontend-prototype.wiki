@@ -52,7 +52,7 @@ Headings communicate the organization of the content on the page. Web browsers, 
 
 **How to test:** run the page through an automated accessibility testing tool to identify any problems with sequentially descending headings **and** manually review the page to ensure headings have been used effectively
 
-## Use anchor links to provide quick access to each paragraph over HTTP
+## Use anchor links to provide quick access to (and sharing of) each paragraph over HTTP
 
 The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link.
 
