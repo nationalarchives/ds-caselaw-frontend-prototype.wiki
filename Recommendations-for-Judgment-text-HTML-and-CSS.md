@@ -50,23 +50,19 @@ Headings communicate the organization of the content on the page. Web browsers, 
 
 The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link.
 
-## Deliver images of an appropriate size
+## Image size, format and text alternatives
 
-While this is not an image heavy page we should still ensure that served images match the display size on the user's screen. 
+While this is not an image heavy page we should:
 
-## Consider introducing SVG images 
-
-The existing images are relatively low quality and appear to have been scanned. Sourcing SVG variants will ensure better resolution across screen resolutions.
+* ensure that served images match the display size on the user's screen. 
+* consider using SVG versions so that rendering is improved across devices and resolutions (the existing images are quite low quality and appear to have been scanned)
+* provide text alternatives for all images. Success Criterion 1.1.1 states that all non-text content that is presented to the user has a text alternative that serves the equivalent purpose. This will allow the information to be changed into other forms people need, such as large print, braille, speech, symbols or simpler language.
 
 ![Sample image included in site](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/image.png?token=AD2CJS56P7ZCFQWUR7HCMKLBZGKIO)
 
 ## Use ARIA to hide decorative content from assistive technologies
 
 There are a number of places where text is included in the HTML of Judgments that seems to serve only for decoration. To ensure this is not interpreted as content by assistive technologies, the Judgment text page within this repository uses ARIA to hide this from assistive technologies. 
-
-## Provide text alternatives for all images
-
-Success Criterion 1.1.1 states that all non-text content that is presented to the user has a text alternative that serves the equivalent purpose. This will allow the information to be changed into other forms people need, such as large print, braille, speech, symbols or simpler language.
 
 ## Externalise CSS and use a methodology such as BEM
 
