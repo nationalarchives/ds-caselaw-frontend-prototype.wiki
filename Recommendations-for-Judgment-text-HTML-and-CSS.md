@@ -18,7 +18,7 @@ Ensuring a meaningful sequence is also necessary to comply with Success Criterio
 
 > “_The intent of this Success Criterion is to enable a user agent to provide an alternative presentation of content while preserving the reading order needed to understand the meaning_”
 
-![How CSS changes a meaningful reading order to match the desired formatting](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/no_css_to_css.png?token=AD2CJS7V53AMAXGUTRDPYBDBYSGV4)
+![How CSS changes a meaningful reading order to match the desired formatting](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/no_css_to_css.png?token=AD2CJS2GSY6V3DFRKCT2CQTBZGKFA)
 
 **How to test:** run the page without CSS and test that the reading order is correct (Note: this is especially important for the judgment heading where the printed order has descriptions appear to the right of what they describe)
 
@@ -58,7 +58,7 @@ While this is not an image heavy page we should still ensure that served images 
 
 The existing images are relatively low quality and appear to have been scanned. Sourcing SVG variants will ensure better resolution across screen resolutions.
 
-![Sample image included in site](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/image.png?token=AD2CJS7IUOY2A52NTRXYRNDBYXDSM)
+![Sample image included in site](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/image.png?token=AD2CJS56P7ZCFQWUR7HCMKLBZGKIO)
 
 ## Use ARIA to hide decorative content from assistive technologies
 
