@@ -24,7 +24,10 @@ Ensuring a meaningful sequence is also necessary to comply with Success Criterio
 
 ![How CSS changes a meaningful reading order to match the desired formatting](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/no_css_to_css.png?token=AD2CJS2GSY6V3DFRKCT2CQTBZGKFA)
 
-**How to test:** run the page without CSS and test that the reading order is correct (Note: this is especially important for the judgment heading where the printed order has descriptions appear to the right of what they describe)
+**How to test:** 
+
+* run the page without CSS and test that the reading order is correct (Note: this is especially important for the judgment heading where the printed order has descriptions appear to the right of what they describe)
+* test the page in Reader View to ensure all elements are rendered
 
 ## Adjust default font size at different screen widths
 
@@ -54,7 +57,9 @@ Headings communicate the organization of the content on the page. Web browsers, 
 
 ![Heading outline of example page](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/heading_outline.png?token=AD2CJS7JWTY6RMZYJ7PKYC3BYSFWG)
 
-**How to test:** run the page through an automated accessibility testing tool to identify any problems with sequentially descending headings **and** manually review the page to ensure headings have been used effectively
+**How to test:** 
+* manually review the page to ensure headings represent page organisation and have been used effectively
+* run the page through an automated accessibility testing tool to identify any problems with sequentially descending headings **and** 
 
 ## Use anchor links to provide quick access to (and sharing of) each paragraph over HTTP
 
