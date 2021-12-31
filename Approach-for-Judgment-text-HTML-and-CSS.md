@@ -4,7 +4,7 @@ This page describes the rationale for the HTML and CSS approach used in the exam
 * comply with the [accessibility duty](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps), and;
 * make the most of the Web while retaining (so far as is possible) the paper document formatting across different contexts of use.
 
-## Ensure standards compliant, valid HTML
+## Standards compliant, valid HTML
 
 This will improve resilience, ensure greater consistency across user agents and help meeting the accessibility duty. WCAG Success Criterion 4.1.1 (Level A) states 
 
@@ -14,7 +14,7 @@ This will improve resilience, ensure greater consistency across user agents and 
 
 ![Screen shot of judgment page validating](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/validation.png?token=AD2CJS4EI6PMHV3KF42TOWDBYSF3Y)
 
-## Structure HTML to support reading order without reliance upon CSS 
+## HTML structured to support reading order without reliance upon CSS 
 
 The judgment text page included in the Flask application is structured to support reading order without reliance upon CSS. This rendering will be experienced by many users of assistive technology, users who choose to enable **reader mode** in their browsers, and the small number of users for whom CSS fails to load. We have then used CSS to recreate the desired layout. This is visible by looking at the source code for the Judgment header. 
 
@@ -29,23 +29,23 @@ Ensuring a meaningful sequence is also necessary to comply with Success Criterio
 * run the page without CSS and test that the reading order is correct (Note: this is especially important for the judgment heading where the printed order has descriptions appear to the right of what they describe)
 * test the page in Reader View to ensure all elements are rendered
 
-## Adjust default font size at different screen widths
+## Adjusting default font size at different screen widths
 
 To aid readability CSS is used to slightly increase font size as the viewport decreases in width. On larger screen sizes the default `1rem` size is used.
 
-## Consider using a different layout on smaller screens
+## Modified layout for smaller screens
 
 The multi column layout of the printed judgment is not best suited to smaller digital displays. It may be beneficial to restrict this presentation to larger screen sizes. The example within the Flask application uses CSS media queries to apply a different presentation on smaller screens. 
 
 ![How layout changes with screen size](https://github.com/nationalarchives/ds-judgments-frontend/raw/main/repo_images/media_queries.gif)
 
-## Expose semantic roles, where appropriate
+## Exposed semantic roles, where appropriate
 
 The Judgment text page included in this document makes use of various semantic elements, including `<time>` for dates, `<address>` for addresses, `<abbr>` for abbreviations and `<q>` or `<blockquote>` for quotes. There are some cases - such as lists within the Judgment text, where a semantic element didn't seem appropriate - so some thought may be required about when/how to apply semantics. 
 
 **How to test**: review the Judgement HTML to ensure semantic elements are used where appropriate.
 
-## Make effective and appropriate use of HTML headings
+## Made effective and appropriate use of HTML headings
 
 Headings communicate the organization of the content on the page. Web browsers, plug-ins, and assistive technologies can use them to provide in-page navigation. The heading approach included in the HTML Judgment page within this repository: 
 
@@ -61,11 +61,11 @@ Headings communicate the organization of the content on the page. Web browsers, 
 * manually review the page to ensure headings represent page organisation and have been used effectively
 * run the page through an automated accessibility testing tool to identify any problems with sequentially descending headings **and** 
 
-## Use anchor links to provide quick access to (and sharing of) each paragraph over HTTP
+## Include anchor links to provide quick access to (and sharing of) each paragraph over HTTP
 
-The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link.
+The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link. We have also used CSS animations in conjunction with the target pseudo class to subtly indicate which element has been linked to.
 
-We may need to give further thought to the best UI patterns for this because the links serve more to provide users with the destination (rather than linking to a location within the page). **Note:** One option to consider might be using `:target`
+![Using target pseudo class with CSS animation](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/target_animation.gif?raw=true)
 
 ## Image size, format and text alternatives
 
@@ -77,23 +77,23 @@ While this is not an image heavy page we should:
 
 ![Sample image included in site](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/image.png?token=AD2CJS56P7ZCFQWUR7HCMKLBZGKIO)
 
-## Use ARIA to hide decorative content from assistive technologies
+## Used ARIA to hide decorative content from assistive technologies
 
 There are a number of places where text is included in the HTML of Judgments that seems to serve only for decoration. To ensure this is not interpreted as content by assistive technologies, the Judgment text page within this repository uses ARIA to hide this from assistive technologies. 
 
-## Externalise CSS and use a methodology such as BEM
+## Externalised CSS and use a methodology such as BEM
 
 This will ensure a clear separation of concerns, improve performance and assist with maintainability (Note: there might be a case for inlining some critical CSS and deferring non-critical CSS resources to improve render times, but this is an optimisation that may not prove justified in the context of a page of this type) 
 
-## Follow performance best practices
+## Followed performance best practices
 
 The judgment text page included in this repository incorporates performance best practices as identified by Lighthouse scoring 100%
 
-## Ensure a CSP that is effective against XSS attacks
+## Ensured a CSP that is effective against XSS attacks
 
 The judgment text page included in this repository has strong Content Security Policy. Since this page is unlikely to require any JavaScript, consider implementing a CSP that does not allow any JavaScript from any source to run on the page. 
 
-## Justified text 
+## Avoided justified text 
 
 The printed Judgment text has justified content. This may not translate well to the Web as 
 
