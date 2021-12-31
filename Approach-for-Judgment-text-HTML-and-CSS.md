@@ -73,7 +73,7 @@ The judgment text page within the application has the an anchor link to each par
 
 There are a number of places where text is included in the HTML of Judgments that seems to serve only for decoration. To ensure this is not interpreted as content by assistive technologies, the Judgment text page within this repository uses ARIA to hide this from assistive technologies. 
 
-## Externalised CSS and use a methodology such as BEM
+## Externalised CSS and used the BEM methodology
 
 This will ensure a clear separation of concerns, improve performance and assist with maintainability (Note: there might be a case for inlining some critical CSS and deferring non-critical CSS resources to improve render times, but this is an optimisation that may not prove justified in the context of a page of this type) 
 
