@@ -4,7 +4,9 @@ This page describes the rationale for the HTML and CSS approach used in the exam
 * comply with the [accessibility duty](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps), and;
 * make the most of the Web while retaining (so far as is possible) the paper document formatting across different contexts of use.
 
-## Standards compliant, valid HTML
+Each heading below describes key aspects of the approach
+
+## Used standards compliant, valid HTML
 
 This will improve resilience, ensure greater consistency across user agents and help meeting the accessibility duty. WCAG Success Criterion 4.1.1 (Level A) states 
 
@@ -14,7 +16,7 @@ This will improve resilience, ensure greater consistency across user agents and 
 
 ![Screen shot of judgment page validating](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/validation.png?token=AD2CJS4EI6PMHV3KF42TOWDBYSF3Y)
 
-## HTML structured to support reading order without reliance upon CSS 
+## Structured HTML to support reading order without reliance upon CSS 
 
 The judgment text page included in the Flask application is structured to support reading order without reliance upon CSS. This rendering will be experienced by many users of assistive technology, users who choose to enable **reader mode** in their browsers, and the small number of users for whom CSS fails to load. We have then used CSS to recreate the desired layout. This is visible by looking at the source code for the Judgment header. 
 
@@ -29,11 +31,11 @@ Ensuring a meaningful sequence is also necessary to comply with Success Criterio
 * run the page without CSS and test that the reading order is correct (Note: this is especially important for the judgment heading where the printed order has descriptions appear to the right of what they describe)
 * test the page in Reader View to ensure all elements are rendered
 
-## Adjusting default font size at different screen widths
+## Changed default font size at different screen widths
 
 To aid readability CSS is used to slightly increase font size as the viewport decreases in width. On larger screen sizes the default `1rem` size is used.
 
-## Modified layout for smaller screens
+## Modified the layout for smaller screens
 
 The multi column layout of the printed judgment is not best suited to smaller digital displays. It may be beneficial to restrict this presentation to larger screen sizes. The example within the Flask application uses CSS media queries to apply a different presentation on smaller screens. 
 
@@ -45,7 +47,7 @@ The Judgment text page included in this document makes use of various semantic e
 
 **How to test**: review the Judgement HTML to ensure semantic elements are used where appropriate.
 
-## Made effective and appropriate use of HTML headings
+## Introduced a HTML heading hierarchy that reflects document structure
 
 Headings communicate the organization of the content on the page. Web browsers, plug-ins, and assistive technologies can use them to provide in-page navigation. The heading approach included in the HTML Judgment page within this repository: 
 
@@ -66,16 +68,6 @@ Headings communicate the organization of the content on the page. Web browsers, 
 The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link. We have also used CSS animations in conjunction with the target pseudo class to subtly indicate which element has been linked to.
 
 ![Using target pseudo class with CSS animation](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/target_animation.gif?raw=true)
-
-## Image size, format and text alternatives
-
-While this is not an image heavy page we should:
-
-* ensure that served images match the display size on the user's screen. 
-* consider using SVG versions so that rendering is improved across devices and resolutions (the existing images are quite low quality and appear to have been scanned)
-* provide text alternatives for all images. Success Criterion 1.1.1 states that all non-text content that is presented to the user has a text alternative that serves the equivalent purpose. This will allow the information to be changed into other forms people need, such as large print, braille, speech, symbols or simpler language.
-
-![Sample image included in site](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/image.png?token=AD2CJS56P7ZCFQWUR7HCMKLBZGKIO)
 
 ## Used ARIA to hide decorative content from assistive technologies
 
@@ -100,3 +92,13 @@ The printed Judgment text has justified content. This may not translate well to 
 > Many people with cognitive disabilities have a great deal of trouble with blocks of text that are justified (aligned to both the left and the right margins). The spaces between words create "rivers of white" running down the page, which can make the text difficult for some people to read. This failure describes situations where this confusing text layout occurs. The best way to avoid this problem is not to create text layout that is fully justified. (Understanding Success Criterion 1.4.8)
 
 The Judgment text page within this repository has not therefore justified the content.
+
+## (Not done yet) Image size, format and text alternatives
+
+While this is not an image heavy page we should:
+
+* ensure that served images match the display size on the user's screen. 
+* consider using SVG versions so that rendering is improved across devices and resolutions (the existing images are quite low quality and appear to have been scanned)
+* provide text alternatives for all images. Success Criterion 1.1.1 states that all non-text content that is presented to the user has a text alternative that serves the equivalent purpose. This will allow the information to be changed into other forms people need, such as large print, braille, speech, symbols or simpler language.
+
+![Sample image included in site](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/image.png?token=AD2CJS56P7ZCFQWUR7HCMKLBZGKIO)
