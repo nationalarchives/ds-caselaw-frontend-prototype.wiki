@@ -29,7 +29,7 @@ Ensuring a meaningful sequence is also necessary to comply with Success Criterio
 **How to test:** 
 
 * run the page without CSS and test that the reading order is correct (Note: this is especially important for the judgment heading where the printed order has descriptions appear to the right of what they describe)
-* test the page in Reader View to ensure all elements are rendered
+* test the page in Reader View to ensure all elements are rendered (Note: while Reader View implementations across browsers and are not clearly specified - both in terms of what they will render and when they will provide users with the option of rendering a reader 'mode', the best chance of maximising compatibility with current and future implementations is to use valid, standards compliant HTML and structure HTML to support reading order)
 
 ## Changed default font size at different screen widths
 
