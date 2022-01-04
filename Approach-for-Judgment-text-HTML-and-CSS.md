@@ -22,7 +22,7 @@ Each heading below describes key aspects of the approach. In summary, we have:
 
 ## Used standards compliant, valid HTML
 
-This will improve resilience, ensure greater consistency across user agents and help meeting the accessibility duty. WCAG Success Criterion 4.1.1 (Level A) states 
+This will improve resilience, ensure greater consistency across user agents and is necessary to meet the accessibility duty. WCAG Success Criterion 4.1.1 (Level A) states 
 
 > “_In content implemented using markup languages, elements have complete start and end tags, elements are nested according to their specifications, elements do not contain duplicate attributes, and any IDs are unique, except where the specifications allow these features. (Level A)_”
 
