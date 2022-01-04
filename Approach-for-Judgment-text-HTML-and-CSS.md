@@ -4,7 +4,21 @@ This page describes the rationale for the HTML and CSS approach used in the exam
 * comply with the [accessibility duty](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps), and;
 * make the most of the Web while retaining (so far as is possible) the paper document formatting across different contexts of use.
 
-Each heading below describes key aspects of the approach
+Each heading below describes key aspects of the approach:
+
+* [Used standards compliant, valid HTML](#used-standards-compliant-valid-html)
+* [Structured HTML to support reading order without reliance upon CSS](#structured-html-to-support-reading-order-without-reliance-upon-css)
+* [Changed default font size at different screen widths](#changed-default-font-size-at-different-screen-widths)
+* [Modified the layout for smaller screens](#modified-the-layout-for-smaller-screens)
+* [Exposed semantic roles, where apprpriate](#exposed-semantic-roles-where-appropriate)
+* [Introduced a HTML heading hierarchy that reflects the document structure](#introduced-a-html-heading-hierarchy-that-reflects-document-structure)
+* [Included anchor links to provide quick access to and sharing of each paragraph over HTTP](#included-anchor-links-to-provide-quick-access-to-and-sharing-of-each-paragraph-over-http)
+* [Used ARIA to hide decorative content from assistive technologies](#used-aria-to-hide-decorative-content-from-assistive-technologies)
+* [Externalised CSS and used the BEM methodology](#externalised-css-and-used-the-bem-methodology)
+* [Followed performance best practices](#followed-performance-best-practices)
+* [Ensured a CSP that is effective against XSS attacks](#ensured-a-csp-that-is-effective-against-xss-attacks)
+* [Avoided justified text](#avoided-justified-text)
+* [(Not done yet) Image size, format and text alternatives](#not-done-yet-image-size-format-and-text-alternatives)
 
 ## Used standards compliant, valid HTML
 
@@ -63,7 +77,7 @@ Headings communicate the organization of the content on the page. Web browsers, 
 * manually review the page to ensure headings represent page organisation and have been used effectively
 * run the page through an automated accessibility testing tool to identify any problems with sequentially descending headings **and** 
 
-## Include anchor links to provide quick access to (and sharing of) each paragraph over HTTP
+## Included anchor links to provide quick access to (and sharing of) each paragraph over HTTP
 
 The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link. We have also used CSS animations in conjunction with the target pseudo class to subtly indicate which element has been linked to.
 
