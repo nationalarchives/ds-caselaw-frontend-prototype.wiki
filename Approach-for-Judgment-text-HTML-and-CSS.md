@@ -4,7 +4,7 @@ This page describes the rationale for the HTML and CSS approach used in the exam
 * comply with the [accessibility duty](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps), and;
 * make the most of the Web while retaining (so far as is possible) the paper document formatting across different contexts of use.
 
-Each heading below describes key aspects of the approach:
+Each heading below describes key aspects of the approach. In summary, we have:
 
 * [Used standards compliant, valid HTML](#used-standards-compliant-valid-html)
 * [Structured HTML to support reading order without reliance upon CSS](#structured-html-to-support-reading-order-without-reliance-upon-css)
