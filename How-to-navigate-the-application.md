@@ -6,7 +6,7 @@ The `README.md` within this repository links to the current abstracted user flow
 
 To interact with the application it will need to be provisioned. If you're getting an 'Application Error' message when visiting any of these URLs it will almost certainly need to be provisioned (speak to Gwyn to provision the application). 
 
-## Accessing different pages
+## Accessing the pages shown in the flow
 
 ### Home page
 
