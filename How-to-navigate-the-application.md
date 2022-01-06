@@ -35,3 +35,7 @@ The disambiguation page can be reached by:
 
 From both pages users have the option of accessing a fuller set of results. 
 
+## Judgment text page
+
+The sample judgment text page can be reached from multiple links within the application or by entering the URL https://jdgmnts.herokuapp.com/ewhc/admin/2021/3290
+
