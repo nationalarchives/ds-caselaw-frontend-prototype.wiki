@@ -2,8 +2,12 @@ This page sets out some things that might be beneficial to include in the Judgme
 
 ## Allow users to opt in to push notifications
 
-The Service Worker API could allow users (those that _choose_ to opt in, that is) to receive push notifications when Judgments meeting their specified criteria are published. These might be faceted by court, collection or some other category. 
+The Service Worker API could allow users (those that _choose_ to opt in, that is) to receive push notifications when Judgments meeting their specified criteria are published. These might be faceted by court, collection or some other category.
+
+There's a balance to be struck here (most implications of push notifications via the Service Worker API are a bit overenthusiastic and underdeliver) and careful thought would be needed to get this right.
 
 ## Explore opportunities for exposing structured data in Judgment text
+
+It might be that there is benefit in exposing structured data within Judgment text pages.
 
 > Contents can be made machine-processable and unambiguous by adding organized (structured) data to the web sites, as markup annotations or as dedicated external metadata files, and linking them to other, related structured datasets. Among other benefits, structured data files support a much wider range of tasks than conventional web sites and are far more efficient to process. <br>_Mastering "Structured Data on the Semantic Web: From HTML5 Microdata to Linked Open Data", By Leslie F. Sikos Ph.D_
