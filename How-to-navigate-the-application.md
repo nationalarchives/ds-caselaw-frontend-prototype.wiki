@@ -22,3 +22,6 @@ Structured search can be accessed via the 'More search options' link that appear
 
 Links within the browse by court section go to the results page with the selected court represented in the form. 
 
+## Recently published judgments
+
+Each link to a recently published judgment takes the user to a the sample Judgment text page. The see all recent judgments takes users to the results page (with order by date descending selected)
