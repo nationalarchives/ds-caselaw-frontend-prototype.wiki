@@ -6,27 +6,29 @@ The `README.md` within this repository links to the current abstracted user flow
 
 To interact with the application it will need to be provisioned. If you're getting an 'Application Error' message when visiting any of these URLs it will almost certainly need to be provisioned (speak to Gwyn to provision the application). 
 
-## Home page
+## Accessing different pages
+
+### Home page
 
 The home page can be accessed at https://jdgmnts.herokuapp.com
 
-## Open Justice License and Terms of Use page
+### Open Justice License and Terms of Use page
 
 Both these pages can be accessed from links in the footer. Both contain dummy (Lorem Ipsum) text which is presented via a redacted Web Font. 
 
-## Link to structured search 
+### Link to structured search 
 
 Structured search can be accessed via the 'More search options' link that appears below the search component on the home page
 
-## Browse by court
+### Browse by court
 
 Links within the browse by court section go to the results page with the selected court represented in the form. 
 
-## Recently published judgments
+### Recently published judgments
 
 Each link to a recently published judgment takes the user to a the sample Judgment text page. The see all recent judgments takes users to the results page (with order by date descending selected)
 
-## Disambiguation page
+### Disambiguation page
 
 The disambiguation page can be reached by:
 
@@ -35,7 +37,7 @@ The disambiguation page can be reached by:
 
 From both pages users have the option of accessing a fuller set of results. 
 
-## Judgment text page
+### Judgment text page
 
 The sample judgment text page can be reached from multiple links within the application or by entering the URL https://jdgmnts.herokuapp.com/ewhc/admin/2021/3290
 
