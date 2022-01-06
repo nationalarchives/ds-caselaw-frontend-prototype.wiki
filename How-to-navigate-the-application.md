@@ -30,7 +30,7 @@ Each link to a recently published judgment takes the user to a the sample Judgme
 
 The disambiguation page can be reached by:
 
-* Using a search term that 'looks like' a neutral citation. You can use anything that follows the format of the one given in the helper text next to the checkbox (the regular expression used is `^\[?\d{4}\]?\s\w{4,5}\s(\d{2,4}|\w{3,4})\s?`). **In this case a message will be shown that says "Your search term appears to match the pattern of a neutral citation so we have limited results to those that have a match the neutral citation"
+* Using a search term that 'looks like' a neutral citation. You can use anything that follows the format of the one given in the helper text next to the checkbox (the regular expression used is `^\[?\d{4}\]?\s\w{4,5}\s(\d{2,4}|\w{3,4})\s?`). **In this case a message will be shown that says "Your search term appears to match the pattern of a neutral citation so we have limited results to those that have a match the neutral citation"**
 * Checking the 'I'm using a neutral citation' checkbox
 
 From both pages users have the option of accessing a fuller set of results. 
