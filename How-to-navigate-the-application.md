@@ -1,8 +1,8 @@
 ## About this page
 
-The `README.md` within this repository sets out the abstract user flows and is the source of truth for how the current iteration is expected to work. This page explains how to follow that flow via the user interface. This is necessary because the Flask application - while it is a fully fledged web application with URL routing, templating and dummy data sources, it has no database or APIs behind it. Essentially, the journeys are faked by following certain steps, which are outlined here. 
+The `README.md` within this repository links to the current abstracted user flows and is the source of truth for how the current iteration is expected to work. This page explains how to follow that flow via the user interface. This is necessary because the Flask application - while it is a fully fledged web application with URL routing, templating and dummy data sources, it has no database or search APIs behind it. Essentially, the journeys are faked by following certain steps, which are outlined here. 
 
-## Getting an error? The app needs provisioning
+### Getting an error? The app needs provisioning
 
 To interact with the application it will need to be provisioned. If you're getting an 'Application Error' message when visiting any of these URLs it will almost certainly need to be provisioned (speak to Gwyn to provision the application). 
 
