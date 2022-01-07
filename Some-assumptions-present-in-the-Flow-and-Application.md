@@ -1,5 +1,7 @@
 This page describes known assumptions that are present in the user flow and Flask application. This is intended to be a 'living' list - so please feel free to add/propose anything that's not represented. 
 
+* **Assumption:** users need to perform a structured search ‘up-front’ rather via filtering
+* **Assumption:** users need a judgment to be available in multiple formats (to determine what might be added to the toolbar at the top)
 * **Assumption:** users need to see the most recent judgments
 * **Assumption:** users need to see the courts covered by the system
 * **Assumption:** users need to search for judgments by neutral citation
