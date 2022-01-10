@@ -18,3 +18,7 @@ It might also be worth exploring how this might impact (or improve) the presenta
 
 In the Flask application it is possible for users to reach zero results by choosing incompatible courts and collections. By using JavaScript as a progressive enhancement it should be possible to limit choices to those that are compatible with those made previously. Again, this needs to be applied with care so as to avoid becoming a frustration for users who cannot understand why they cannot see all available options or know how to undo a previous choice that is limiting their current options.
 
+## Tailor the judgment text page presentation for users that appear to be new 
+
+It might be beneficial to add some introductory content to judgment text pages to help orientate users that appear to have landed from an external search engine result (and to hide this content from users who are likely to be familiar with the system already). This might be achieved in a number of ways (one of which is to use cookies, another might be to include a parameter in internal links - there are trade-offs for either). 
+
