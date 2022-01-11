@@ -19,7 +19,7 @@ This page describes known assumptions that are present in the user flow and Flas
 * **Assumption:** users need to access judgments on a broad range of devices, such as mobile phones, smartwatches etc.
 * **Assumption:** users need help if they encounter no results for their search 
 * **Assumptions relating to the Judgment text page:**
-    * some users - especially those arriving from an external link will benefit from having an introduction to the service to help orientate them
+    * some users - especially those arriving from an external link who may be new to the system - will benefit from having an introduction to the service to help orientate them
     * it is possible to mark up specific metadata and control its inclusion in the judgment text page. This includes:
         * Neutral citation
         * Case number(s)
