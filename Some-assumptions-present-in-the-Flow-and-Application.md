@@ -26,7 +26,7 @@ This page describes known assumptions that are present in the user flow and Flas
         * Date
         * Court
         * Before [List]
-        * Between [List of key value]
+        * Between [Key, value list - i.e. An **[Interested party]** is **[Name of interested party]**
         * Representatives
         * Individual paragraphs
 
