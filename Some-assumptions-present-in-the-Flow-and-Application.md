@@ -29,6 +29,8 @@ This page describes known assumptions that are present in the user flow and Flas
         * Between [Key, value list - i.e. An **[Interested party]** is **[Name of interested party]**
         * Representatives
         * Individual paragraphs
+    * Where a judgment contains an excerpt from another judgment, it is possible to mark this up as such
+
 
 
 
