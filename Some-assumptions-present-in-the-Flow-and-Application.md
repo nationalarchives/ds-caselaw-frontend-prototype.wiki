@@ -14,9 +14,22 @@ This page describes known assumptions that are present in the user flow and Flas
     * search for judgments by collection
     * search for judgments by court
 * **Assumption:** users need to access and link to specific paragraphs within a judgment
+* **Assumption:** it is possible to determine if a user's query matches the pattern for a neutral citation, even if they haven't explicitly indicated that it is a neutral citation
 * **Assumption:** there is a user need to assist users who have entered a neutral citation as a search term but not explicitly indicated that it is a neutral citation
 * **Assumption:** users need to access judgments on a broad range of devices, such as mobile phones, smartwatches etc.
 * **Assumption:** users need help if they encounter no results for their search 
+* **Assumptions relating to the Judgment text page:**
+    * some users - especially those arriving from an external link will benefit from having an introduction to the service to help orientate them
+    * it is possible to mark up specific metadata and control its inclusion in the judgment text page. This includes:
+        * Neutral citation
+        * Case number(s)
+        * Date
+        * Court
+        * Before [List]
+        * Between [List of key value]
+        * Representatives
+        * Individual paragraphs
+
 
 
 
