@@ -10,7 +10,7 @@ This page lists all feedback received for Iteration 1.7
 * Closer alignment with TNA and Etna visual design is needed, picking up Etna design patterns where possible
 * References to 'Court Judgments' should also include 'Tribunal Decisions' since these will also be accessed via the service
 * Consider what routes are available for users to get back to search and browse from a judgment text page
-* Consider use of icons
+* Reconsider use of icons
 
 ## Feedback session 14 January 
 
