@@ -10,10 +10,9 @@ This page lists all feedback received for Iteration 1.7
 * Closer alignment with Etna visual design is needed, picking up Etna design patterns where possible
 * References to 'Court Judgments' should also include 'Tribunal Decisions' since these will also be accessed via the service
 * Consider what routes are available for users to get back to search and browse from a judgment text page
+* Consider use of icons
 
 ## Feedback session 14 January 
-
-
 
 * From the research TDR have been doing with clerks, users are used to entering a neutral citation and going straight in to check whether judgment has been published. This currently happens in BAILLI.
 * It might be that a lot of users will land on the judgments page/section from an external source - and then move between this system, sections of a judgment, and legislation.gov.uk - as part of their research. It might be good therefore to keep the judgment name visible when scrolling down so that they are aware of which judgments they have in view at all times
