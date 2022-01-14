@@ -3,7 +3,7 @@ This page lists all feedback received for Iteration 1.7
 ## During team meeting on 12 January
 
 * 'Home' link within breadcrumb needs disambiguating
-* Ensure icons used are appropriate (specific mention of gavel)
+* Ensure icons used are appropriate for the context of these judgments
 
 ## Email to NW, RRJ, MB and GJ 13 January
 
