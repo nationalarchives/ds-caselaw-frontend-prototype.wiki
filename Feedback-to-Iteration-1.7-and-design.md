@@ -15,7 +15,7 @@ This page lists all feedback received for Iteration 1.7
 ## Feedback session 14 January 
 
 * From the research TDR have been doing with clerks, users are used to entering a neutral citation and going straight in to check whether judgment has been published. This currently happens in BAILLI.
-* It might be that a lot of users will land on the judgments page/section from an external source - and then move between this system, sections of a judgment, and legislation.gov.uk - as part of their research. It might be good therefore to keep the judgment name visible when scrolling down so that they are aware of which judgments they have in view at all times
+* It might be that a lot of users will land on the judgments page/section from an external source - and then move between this system, sections of a judgment, and legislation.gov.uk as part of their research. It might be good therefore to keep the judgment name visible when scrolling down so that they are aware of which judgments they have in view at all times
 * Consider looking at the basic layout of legislation, so that people don’t have to learn a new layout in this system
 * Do we need to include an option to view the Welsh language version?
 * Users may be searching by Judge as well as by court (it may need to be elevated from an advanced search)
