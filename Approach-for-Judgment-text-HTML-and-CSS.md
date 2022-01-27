@@ -1,4 +1,4 @@
-This page describes the rationale for the HTML and CSS approach used in the example Judgment text page presented in the Flask application. Many of these will be necessary, while some are 'nice to have'.The overall approach seeks to:
+This page describes the rationale for the HTML and CSS approach used in the example Judgment text page presented in the Flask application. Many of these will be necessary, while some are 'nice to have'. The overall approach seeks to:
 
 * meet the needs across various contexts of use (incl. mobile etc.), 
 * comply with the [accessibility duty](https://www.gov.uk/guidance/accessibility-requirements-for-public-sector-websites-and-apps), and;
