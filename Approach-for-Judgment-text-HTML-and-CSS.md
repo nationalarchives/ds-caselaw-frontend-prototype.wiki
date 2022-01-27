@@ -22,7 +22,7 @@ Each heading below describes key aspects of the approach. In summary, we have:
 
 ## Used standards compliant, valid HTML
 
-This will improve resilience, ensure greater consistency across user agents and is necessary to meet the accessibility duty. WCAG Success Criterion 4.1.1 (Level A) states 
+This will improve resilience, ensure greater consistency across user agents and is **necessary to meet the accessibility duty**. WCAG Success Criterion 4.1.1 (Level A) states 
 
 > “_In content implemented using markup languages, elements have complete start and end tags, elements are nested according to their specifications, elements do not contain duplicate attributes, and any IDs are unique, except where the specifications allow these features. (Level A)_”
 
@@ -31,6 +31,8 @@ This will improve resilience, ensure greater consistency across user agents and 
 ![Screen shot of judgment page validating](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/validation.png?token=AD2CJS4EI6PMHV3KF42TOWDBYSF3Y)
 
 ## Structured HTML to support reading order without reliance upon CSS 
+
+This is necessary to comply with the accessibility duty.
 
 The judgment text page included in the Flask application is structured to support reading order without reliance upon CSS. This rendering will be experienced by many users of assistive technology, users who choose to enable **reader mode** in their browsers, and the small number of users for whom CSS fails to load. We have then used CSS to recreate the desired layout. This is visible by looking at the source code for the Judgment header. 
 
@@ -47,11 +49,11 @@ Ensuring a meaningful sequence is also necessary to comply with Success Criterio
 
 ## Changed default font size at different screen widths
 
-To aid readability CSS is used to slightly increase font size as the viewport decreases in width. On larger screen sizes the default `1rem` size is used.
+This is a 'nice to have' for the purpose of aiding readability. CSS is used to slightly increase font size as the viewport decreases in width. On larger screen sizes the default `1rem` size is used.
 
 ## Modified the layout for smaller screens
 
-The multi column layout of the printed judgment is not best suited to smaller digital displays. It may be beneficial to restrict this presentation to larger screen sizes. The example within the Flask application uses CSS media queries to apply a different presentation on smaller screens. 
+The multi column layout of the printed judgment is not best suited to smaller digital displays. It may be beneficial to restrict this presentation to larger screen sizes. The example within the Flask application uses external CSS media queries to apply a different presentation on smaller screens. 
 
 ![How layout changes with screen size](https://github.com/nationalarchives/ds-judgments-frontend/raw/main/repo_images/media_queries.gif)
 
@@ -74,12 +76,13 @@ Headings communicate the organization of the content on the page. Web browsers, 
 ![Heading outline of example page](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/heading_outline.png?token=AD2CJS7JWTY6RMZYJ7PKYC3BYSFWG)
 
 **How to test:** 
+
 * manually review the page to ensure headings represent page organisation and have been used effectively
 * run the page through an automated accessibility testing tool to identify any problems with sequentially descending headings **and** 
 
 ## Included anchor links to provide quick access to (and sharing of) each paragraph over HTTP
 
-The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link. We have also used CSS animations in conjunction with the target pseudo class to subtly indicate which element has been linked to.
+The judgment text page within the application has the an anchor link to each paragraph. This allows any paragraph to be accessed directly from a web link. We have also used CSS animations in conjunction with the a pseudo class to subtly indicate which element has been linked to on arrival.
 
 ![Using target pseudo class with CSS animation](https://raw.githubusercontent.com/nationalarchives/ds-judgments-frontend/main/repo_images/target_animation.gif?raw=true)
 
@@ -89,7 +92,9 @@ There are a number of places where text is included in the HTML of Judgments tha
 
 ## Externalised CSS and used the BEM methodology
 
-This will ensure a clear separation of concerns, improve performance and assist with maintainability (Note: there might be a case for inlining some critical CSS and deferring non-critical CSS resources to improve render times, but this is an optimisation that may not prove justified in the context of a page of this type) 
+In addition to significantly aiding maintainability over the medium- to long-term this will ensure a clear separation of concerns and improve performance (Note: there might be a case for inlining some critical CSS and deferring non-critical CSS resources to improve render times, but this is an optimisation that may not prove justified in the context of a page of this type). 
+
+We would suggest all CSS is loaded via external stylesheets.
 
 ## Followed performance best practices
 
@@ -97,11 +102,11 @@ The judgment text page included in this repository incorporates performance best
 
 ## Ensured a CSP that is effective against XSS attacks
 
-The judgment text page included in this repository has strong Content Security Policy. Since this page is unlikely to require any JavaScript, consider implementing a CSP that does not allow any JavaScript from any source to run on the page. 
+The judgment text page included in this repository has strong Content Security Policy. Since this page is unlikely to require any JavaScript, consider implementing a CSP that does not allow any JavaScript (include that which may be introduced by browser extensions) from _any_ source to run on the page. 
 
 ## Avoided justified text 
 
-The printed Judgment text has justified content. This may not translate well to the Web as 
+The printed Judgment text has justified content. This may not translate well to the Web because: 
 
 > Many people with cognitive disabilities have a great deal of trouble with blocks of text that are justified (aligned to both the left and the right margins). The spaces between words create "rivers of white" running down the page, which can make the text difficult for some people to read. This failure describes situations where this confusing text layout occurs. The best way to avoid this problem is not to create text layout that is fully justified. (Understanding Success Criterion 1.4.8)
 
